@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Villa Rentals | South African Escape</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Villa Luxe</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#book" class="nav-link book-btn">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Your South African Escape Awaits</h1>
+            <p class="hero-subtitle">Experience luxury redefined in our exclusive villa retreat</p>
+            <button class="cta-button" onclick="scrollToSection('book')">Discover Paradise</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="book" class="introduction">
+        <div class="intro-container">
+            <div class="intro-image">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Luxury Villa Exterior">
+            </div>
+            <div class="intro-content">
+                <div class="booking-card">
+                    <h3>Reserve Your Stay</h3>
+                    <p>Limited availability - Book your exclusive retreat today</p>
+                    
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <label for="checkin">Check-in Date</label>
+                            <input type="date" id="checkin" name="checkin" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="checkout">Check-out Date</label>
+                            <input type="date" id="checkout" name="checkout" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="8">8+ Guests</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="book-now-btn">Book Now</button>
+                    </form>
+                    
+                    <div class="booking-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Instant Confirmation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Free Cancellation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>24/7 Concierge</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider Section -->
+    <section class="divider">
+        <div class="divider-overlay"></div>
+        <div class="divider-content">
+            <h2>Wake Up Where Luxury Meets Nature</h2>
+            <p>A villa designed for unforgettable memories</p>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="rooms-container">
+            <div class="rooms-header">
+                <h2>Exclusive Accommodations</h2>
+                <p>Each space crafted for the ultimate in comfort and elegance</p>
+            </div>
+            
+            <div class="rooms-content">
+                <div class="rooms-list">
+                    <div class="room-item active" data-room="master">
+                        <h3>Master Suite</h3>
+                        <p>Spacious retreat with panoramic ocean views and private terrace</p>
+                        <span class="room-price">From $850/night</span>
+                    </div>
+                    
+                    <div class="room-item" data-room="villa">
+                        <h3>Ocean Villa</h3>
+                        <p>Private villa with infinity pool and direct beach access</p>
+                        <span class="room-price">From $1,200/night</span>
+                    </div>
+                    
+                    <div class="room-item" data-room="penthouse">
+                        <h3>Penthouse Suite</h3>
+                        <p>Ultimate luxury with 360-degree views and personal butler service</p>
+                        <span class="room-price">From $2,000/night</span>
+                    </div>
+                    
+                    <div class="room-item" data-room="garden">
+                        <h3>Garden Retreat</h3>
+                        <p>Secluded sanctuary surrounded by indigenous gardens</p>
+                        <span class="room-price">From $650/night</span>
+                    </div>
+                </div>
+                
+                <div class="rooms-gallery">
+                    <div class="room-image active" id="master">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Master Suite">
+                    </div>
+                    <div class="room-image" id="villa">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Ocean Villa">
+                    </div>
+                    <div class="room-image" id="penthouse">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Penthouse Suite">
+                    </div>
+                    <div class="room-image" id="garden">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Garden Retreat">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h2>Let's Create Your Perfect Stay</h2>
+                <p>We'll get back to you promptly to make your stay seamless</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Location</h4>
+                        <p>Cape Town, South Africa<br>Overlooking the Atlantic Ocean</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Contact</h4>
+                        <p>+27 21 123 4567<br>hello@villaluxe.co.za</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Availability</h4>
+                        <p>Year-round luxury<br>Limited exclusive bookings</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tell us about your dream stay..." rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Villa Luxe</h3>
+                    <p>Your gateway to South African luxury</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#book">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Villa Luxe. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
